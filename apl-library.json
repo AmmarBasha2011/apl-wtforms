@@ -1,0 +1,20 @@
+{
+  "name": "wtforms",
+  "package": "wtforms",
+  "version": "1.0.0",
+  "title": "مكتبة wtforms — نماذج الويب للغة APL",
+  "description": "نماذج الويب. كلمات عربية للغة APL تلف حزمة wtforms.",
+  "entry": "wtforms_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wtforms"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wtforms"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wtforms"
+}
